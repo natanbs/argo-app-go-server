@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: argo-app-go-server
-        image: floci-ecr-registry:5000/argo-app-go-server:v1.0.247
+        image: floci-aws-ecr-registry:5000/argo-app-go-server:v1.0.247
         imagePullPolicy: Always
         envFrom:
         - secretRef:
