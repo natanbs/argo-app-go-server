@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: argo-app-go-server
-        image: floci-aws-ecr-registry:5000/argo-app-go-server:v1.0.248
+        image: floci-aws-ecr-registry:5000/argo-app-go-server:v1.0.249
         imagePullPolicy: Always
         envFrom:
         - secretRef:
@@ -25,7 +25,7 @@ spec:
             optional: true
         env:
         - name: IMAGE_TAG
-          value: "v1.0.248"
+          value: "v1.0.249"
         - name: PORT
           value: "8080"
         ports:
